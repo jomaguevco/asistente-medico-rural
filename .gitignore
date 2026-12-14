@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Datos de pacientes / casos generados (NUNCA versionar datos sensibles)
+casos/
+*.caso.json
+datos_pacientes/
+
+# Secretos (API keys, etc.)
+.env
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de herramientas (Claude Code)
+.claude/

@@ -1,0 +1,14 @@
+# --- Dependencias para desarrollo en PC (Windows/Mac/Linux) ---
+# Triaje conversacional con IA (Fase 2):
+anthropic>=0.104           # SDK de Claude
+
+# Backend y portal médico (Fase 3):
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9    # para los formularios HTML del portal
+
+# --- Dependencias SOLO para la Raspberry Pi (no instalar en Windows) ---
+# Ver requirements-pi.txt cuando lleguemos a esa fase:
+#   adafruit-circuitpython-max30102   # sensor de pulso + SpO2
+#   adafruit-circuitpython-mlx90614   # sensor de temperatura sin contacto
+#   picamera2                         # cámara de la Raspberry Pi
