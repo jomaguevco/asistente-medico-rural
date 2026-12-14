@@ -1,6 +1,6 @@
 # Hardware: lista de materiales y conexiones
 
-> ⚠️ **Los precios son REFERENCIALES** (orden de magnitud, ~2026, mercado peruano)
+> **Los precios son REFERENCIALES** (orden de magnitud, ~2026, mercado peruano)
 > y varían por proveedor, importación y tipo de cambio. **Cotiza con tiendas
 > locales** (p. ej. en Lima: tiendas de electrónica/robótica) antes de poner cifras
 > en tu tesis. Úsalos solo para dimensionar el presupuesto.

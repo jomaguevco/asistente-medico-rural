@@ -126,14 +126,14 @@ classDiagram
 ```mermaid
 flowchart TD
     A["Caso evaluado<br/>(signos + síntomas + imagen)"] --> B{¿Banderas rojas<br/>críticas?}
-    B -->|Sí| ROJO["🔴 ROJO<br/>Emergencia — atención inmediata"]
+    B -->|Sí| ROJO["ROJO<br/>Emergencia — atención inmediata"]
     B -->|No| C{¿Signos vitales<br/>peligrosos?}
-    C -->|Sí| NARANJA["🟠 NARANJA<br/>Muy urgente"]
+    C -->|Sí| NARANJA["NARANJA<br/>Muy urgente"]
     C -->|No| D{¿Alteración<br/>moderada / fiebre?}
-    D -->|Sí| AMARILLO["🟡 AMARILLO<br/>Urgente"]
+    D -->|Sí| AMARILLO["AMARILLO<br/>Urgente"]
     D -->|No| E{¿Requiere<br/>valoración médica?}
-    E -->|Sí| VERDE["🟢 VERDE<br/>Poco urgente"]
-    E -->|No| AZUL["🔵 AZUL<br/>No urgente / orientación"]
+    E -->|Sí| VERDE["VERDE<br/>Poco urgente"]
+    E -->|No| AZUL["AZUL<br/>No urgente / orientación"]
 ```
 
 ---
